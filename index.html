@@ -547,7 +547,7 @@
            ========================================================================= */
         const game20Words = [
             // b (5)
-            { id: 1, letter: 'b', word: 'ball', emoji: '⚽', phonics: 'ba' },
+            { id: 1, letter: 'b', word: 'ball', emoji: '⚽', phonics: 'b' },
             { id: 2, letter: 'b', word: 'bear', emoji: '🐻', phonics: 'ba' },
             { id: 3, letter: 'b', word: 'banana', emoji: '🍌', phonics: 'ba' },
             { id: 4, letter: 'b', word: 'boat', emoji: '⛵', phonics: 'ba' },
@@ -996,7 +996,7 @@
 
             const banner = document.getElementById('game-feedback-banner');
             if (isSolved) {
-                banner.innerHTML = `<span class="px-5 py-2 rounded-full bg-emerald-100 border-2 border-emerald-400 font-display text-xl sm:text-2xl font-bold text-emerald-800">⭐ yay! "${item.word}" starts with "${item.letter}"!</span>`;
+                banner.innerHTML = `<span class="px-5 py-2 rounded-full bg-emerald-100 border-2 border-emerald-400 font-display text-xl sm:text-2xl font-bold text-emerald-800">⭐ yay!!</span>`;
             } else {
                 banner.innerHTML = `<p class="font-display text-xl sm:text-2xl font-bold text-slate-700">which small letter sound starts <span class="text-indigo-600">${item.word}</span>?</p>`;
             }

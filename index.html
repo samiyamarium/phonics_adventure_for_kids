@@ -1037,7 +1037,8 @@
 
                 banner.innerHTML = `<span class="px-5 py-2 rounded-full bg-emerald-100 border-2 border-emerald-400 font-display text-xl sm:text-2xl font-bold text-emerald-800 animate-pop-big">🎉 yay! ${item.letter} says ${item.phonics} for ${item.word}!</span>`;
                 animateMascot(`yay! ${item.letter} is for ${item.word}!`);
-                speakCheerfully(`yay! ${item.letter} says ${item.phonics} for ${item.word}!`, 0.88, 1.22);
+                speakCheerfully(`yay! ${item.letter} ` , 0.88, 1.22); 
+                //says ${item.phonics} for ${item.word}!`
 
                 renderStickerBarAndOverview();
                 shootConfetti(22);
